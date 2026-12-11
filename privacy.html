@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>리뷰팩(ReviewPack) 개인정보처리방침</title>
+<meta name="description" content="리뷰팩(ReviewPack) 크롬 확장 프로그램의 개인정보처리방침. 서버 전송 없이 브라우저에서만 동작합니다.">
+<style>
+  :root{
+    --ink:#1f2233;
+    --body:#3d4257;
+    --muted:#6b7185;
+    --line:#e5e7f0;
+    --indigo:#4338ca;
+    --violet:#6d5bf6;
+    --bg:#f6f7fb;
+    --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--body);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR","Noto Sans CJK KR",system-ui,"Segoe UI",Roboto,sans-serif;
+    font-size:16px;
+    line-height:1.75;
+    letter-spacing:-0.01em;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:44px 20px 72px}
+  .head{
+    background:linear-gradient(135deg,#6d5bf6 0%,#4338ca 100%);
+    border-radius:20px;
+    padding:30px 28px 26px;
+    color:#fff;
+    box-shadow:0 12px 30px rgba(67,56,202,.22);
+  }
+  .brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .mark{
+    width:40px;height:40px;border-radius:11px;
+    background:rgba(255,255,255,.16);
+    display:flex;align-items:center;justify-content:center;
+    flex:0 0 auto;
+  }
+  .mark svg{display:block}
+  .brand b{font-size:16px;font-weight:700;letter-spacing:0}
+  .brand > div{display:flex;align-items:baseline;gap:7px}
+  .brand > div span{font-size:13px;color:#dcd7ff}
+  .head h1{margin:0 0 10px;font-size:26px;line-height:1.4;font-weight:700;letter-spacing:-0.02em}
+  .head .meta{margin:0;font-size:14px;color:#e2ddff}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:32px 30px 12px;
+    margin-top:20px;
+    box-shadow:0 1px 2px rgba(30,27,75,.04);
+  }
+  .lead{
+    margin:0 0 26px;
+    padding:16px 18px;
+    background:#f4f2ff;
+    border-radius:12px;
+    color:#392f8f;
+    font-size:15.5px;
+    line-height:1.7;
+  }
+  section{padding:4px 0 22px;border-bottom:1px solid var(--line);margin-bottom:22px}
+  section:last-of-type{border-bottom:0;margin-bottom:6px}
+  h2{
+    margin:0 0 10px;
+    font-size:17.5px;
+    font-weight:700;
+    color:var(--ink);
+    letter-spacing:-0.015em;
+  }
+  h2 .num{
+    display:inline-block;
+    min-width:24px;height:24px;line-height:24px;
+    margin-right:8px;
+    border-radius:7px;
+    background:#eef0ff;
+    color:var(--indigo);
+    font-size:13px;
+    font-weight:700;
+    text-align:center;
+    vertical-align:1px;
+  }
+  p{margin:0 0 10px}
+  p.last{margin-bottom:0}
+  ul{margin:0 0 10px;padding-left:20px}
+  li{margin:2px 0}
+  code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:13.5px;
+    background:#f1f2f8;
+    border-radius:5px;
+    padding:2px 6px;
+    color:#3b3f57;
+  }
+  a{color:var(--indigo);text-decoration:none;border-bottom:1px solid #c9c4f7}
+  a:hover{background:#f4f2ff}
+  .note{margin-top:24px;font-size:13.5px;color:var(--muted);line-height:1.7}
+  footer{
+    margin-top:22px;
+    text-align:center;
+    font-size:13px;
+    color:var(--muted);
+    line-height:1.8;
+  }
+  footer b{color:#5a6078;font-weight:600}
+  @media (max-width:520px){
+    .wrap{padding:22px 14px 52px}
+    .head{padding:24px 20px;border-radius:16px}
+    .head h1{font-size:22px}
+    .card{padding:24px 20px 6px;border-radius:14px}
+    body{font-size:15.5px}
+  }
+  @media print{
+    body{background:#fff}
+    .head{box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .card{box-shadow:none;border-color:#ddd}
+    .wrap{padding:0}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="head">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v8a1.5 1.5 0 0 1-1.5 1.5H10l-4.2 3.4A.6.6 0 0 1 5 17.8V15h.5A1.5 1.5 0 0 1 4 13.5v-8Z" fill="#fff" opacity=".95"/>
+          <path d="M8 8h8M8 11h5" stroke="#5b4be8" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <div><b>리뷰팩</b><span>ReviewPack</span></div>
+    </div>
+    <h1>개인정보처리방침</h1>
+    <p class="meta">최종 수정일 2026-12-11 · Chrome 웹스토어 확장 프로그램</p>
+  </header>
+
+  <main class="card">
+    <p class="lead">리뷰팩은 이용자의 개인정보를 수집하지 않습니다. 회원가입도, 로그인도, 서버도 없습니다. 수집한 리뷰와 Q&amp;A는 이용자의 브라우저 안에서만 처리됩니다.</p>
+
+    <section>
+      <h2><span class="num">1</span>수집하는 개인정보</h2>
+      <p class="last">리뷰팩은 이용자의 개인정보를 수집하지 않습니다. 회원가입, 로그인, 이메일 입력 절차가 없습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">2</span>데이터 처리 위치</h2>
+      <p class="last">리뷰팩이 읽는 상품명·가격·리뷰·Q&amp;A는 이용자가 현재 열어 둔 상품 페이지의 화면 내용이며, 모든 처리는 이용자의 브라우저 안에서만 이루어집니다. 어떤 데이터도 외부 서버로 전송·저장되지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">3</span>브라우저에 저장하는 정보</h2>
+      <p class="last">마지막으로 선택한 수집 범위(현재 화면 / 50건 / 100건) 1개 값만 <code>chrome.storage.local</code>에 저장됩니다. 이 값은 확장을 삭제하면 함께 사라집니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">4</span>파일 저장</h2>
+      <p class="last">이용자가 [엑셀용 CSV 다운로드]를 누를 때만, 수집한 리뷰·Q&amp;A를 CSV 파일로 만들어 이용자의 다운로드 폴더에 저장합니다. 이 파일은 이용자의 것이며 확장은 이후 접근하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">5</span>제3자 제공</h2>
+      <p class="last">제공하지 않습니다. 전송 자체가 없습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">6</span>리뷰 작성자 정보</h2>
+      <p class="last">리뷰 작성자 표시는 상품 페이지에 공개된 형태(예: <code>ki***</code>) 그대로이며, 확장이 이를 추적하거나 다른 정보와 결합하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">7</span>문의</h2>
+      <p class="last">개인정보 처리에 관한 문의는 아래 이메일로 보내 주세요.<br>
+      이메일: <a href="mailto:lovehopeenjoy@gmail.com">lovehopeenjoy@gmail.com</a></p>
+    </section>
+
+    <p class="note">
+      이 방침은 확장 프로그램의 기능이나 관련 법령·정책이 바뀌면 갱신될 수 있으며, 변경 시 이 페이지에 최종 수정일과 함께 게시합니다.
+    </p>
+  </main>
+
+  <footer>
+    <b>리뷰팩 ReviewPack</b> · 리뷰 → 엑셀·AI 프롬프트<br>
+    Chrome 웹스토어 확장 프로그램 · 서버 전송 없이 브라우저에서만
+  </footer>
+
+</div>
+</body>
+</html>
